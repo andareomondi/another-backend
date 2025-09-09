@@ -56,7 +56,7 @@ MIDDLEWARE = [
 
 CORS_ALLOW_ALL_ORIGINS = True
 
-CSRF_TRUSTED_ORIGINS = ["https://backend-77dj.onrender.com", "http://localhost:8000"]
+CSRF_TRUSTED_ORIGINS = ["https://another-backend.onrender.com", "http://localhost:8000"]
 
 ROOT_URLCONF = "backend.urls"
 
